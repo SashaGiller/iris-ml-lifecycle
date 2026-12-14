@@ -1,0 +1,19 @@
+{
+  "fingerprint": "148b6faae3663b6f7fce65d7d357b27e65e9d75499ed9d62a49e80382af0a035",
+  "inputs": {
+    "candidate": "dummy_v1",
+    "data_manifest_sha256": "e238926ac3caedeafec829c92119d37225989396cb4dc65e210f733b044f41df",
+    "data_version": "iris-split-v1",
+    "eval_sha256": "b28a15b3533f8cb7afea19cb82ec610c449c1ef691c6a6f72756d03947922458",
+    "eval_version": "iris-eval-v1",
+    "gate_sha256": "2b4cd99d42f3daf32106df691a387670a1fa846df5ba5b0f9b4cfe12e5da537a",
+    "gate_version": "quality-gate-v1",
+    "mlflow_run_id": "908e76304c1e49c0b1a93225872f866c",
+    "model_sha256": "375a9366c09eaa21fda345c1ef24b2dcf783fabdb5388d792124772a621df0a5"
+  },
+  "invalid_api_cases_pending": 2,
+  "no_training": true,
+  "status": "ok",
+  "step": "prepare",
+  "valid_eval_cases": 18
+}

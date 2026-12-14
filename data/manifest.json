@@ -1,0 +1,39 @@
+{
+  "dataset": "Iris (scikit-learn built-in load_iris)",
+  "data_version": "iris-split-v1",
+  "eval_version": "iris-eval-v1",
+  "split_seed": 42,
+  "algorithm": "two stratified train_test_split calls, then sorted by source_index",
+  "sizes": {
+    "raw": 150,
+    "train": 108,
+    "validation": 24,
+    "eval_valid": 18,
+    "eval_cases": 20
+  },
+  "features": [
+    "sepal_length_cm",
+    "sepal_width_cm",
+    "petal_length_cm",
+    "petal_width_cm"
+  ],
+  "classes": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "versions": {
+    "sklearn": "1.8.0",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5"
+  },
+  "sha256": {
+    "data/iris_raw.csv": "332d7a40004ccba0d0caa0fe58ef968dc4648393a19abf4147331100b56713d1",
+    "data/train.csv": "9e06ade2a12bcdf42d008b53a741edc709d8813e8ff7aa76e7895a1db66cb859",
+    "data/validation.csv": "bbc304fc280ec894dd392b7a773a8fe34c85026def13b64d334dd75a3093a2ae",
+    "eval/valid_eval.csv": "b28a15b3533f8cb7afea19cb82ec610c449c1ef691c6a6f72756d03947922458",
+    "eval/cases.jsonl": "52f04031fb1c15a59bc9e27ff90b1acc09bbd83263c593ffeb2097e94f3e8065",
+    "eval/gate_v1.json": "2b4cd99d42f3daf32106df691a387670a1fa846df5ba5b0f9b4cfe12e5da537a"
+  },
+  "note": "Do not use eval/valid_eval.csv or eval/cases.jsonl to train or tune models."
+}

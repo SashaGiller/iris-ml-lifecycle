@@ -1,0 +1,7 @@
+# Preserve byte-for-byte checksums across Windows and Linux.
+data/** -text
+eval/** -text
+reports/** -text
+models/** -text
+scripts/train_models.py -text
+scripts/evaluate_models.py -text

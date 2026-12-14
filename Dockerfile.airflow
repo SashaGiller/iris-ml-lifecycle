@@ -1,0 +1,5 @@
+# Airflow runs in its own container, apart from the local Python environment.
+FROM apache/airflow:3.1.5-python3.11
+RUN pip install --no-cache-dir \
+    "apache-airflow==${AIRFLOW_VERSION}" \
+    numpy==2.3.5 pandas==2.2.3 scikit-learn==1.8.0 joblib==1.5.3

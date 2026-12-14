@@ -1,0 +1,19 @@
+{
+  "accuracy": 0.8888888888888888,
+  "api_quality_gate_passed": true,
+  "invalid_cases": 2,
+  "invalid_checks_passed": 2,
+  "invalid_http_status": 422,
+  "macro_f1": 0.888888888888889,
+  "metric_threshold": 0.8,
+  "mlflow_run_id": "a281636777e748a48726a4210f40f379",
+  "model": "logreg_v1",
+  "model_sha256": "02b23ab7a508ce89e9fdf8fae30b1b24c802cafe074ec049d1cfb54597af9ffb",
+  "note": "API checks complete; production Registry alias/rollback deferred to Stage 6.",
+  "production_released": false,
+  "registry_name": "iris-classifier",
+  "registry_version": "1",
+  "stage": 5,
+  "stage4_fingerprint": "c29a5801884cc2d855b51812eb44ee105b95c2628c91f7a656896b2b58009133",
+  "valid_cases": 18
+}

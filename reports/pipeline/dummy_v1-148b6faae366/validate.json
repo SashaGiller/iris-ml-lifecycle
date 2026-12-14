@@ -1,0 +1,11 @@
+{
+  "api_validation_pending": true,
+  "candidate": "dummy_v1",
+  "fingerprint": "148b6faae3663b6f7fce65d7d357b27e65e9d75499ed9d62a49e80382af0a035",
+  "macro_f1": 0.16666666666666666,
+  "metric_gate_passed": false,
+  "min_macro_f1": 0.8,
+  "production_release_permitted": false,
+  "status": "blocked",
+  "step": "validate"
+}

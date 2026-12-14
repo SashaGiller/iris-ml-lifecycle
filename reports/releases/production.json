@@ -1,0 +1,20 @@
+{
+  "api_gate_sha256": "f4daef64c6516e7d3c286723eca9b565a5f1bab2d46a8b3573609840d613f40f",
+  "data_version": "iris-split-v1",
+  "eval_version": "iris-eval-v1",
+  "invalid_api_cases": 2,
+  "macro_f1": 0.888888888888889,
+  "metric": "macro_f1",
+  "mlflow_run_id": "a281636777e748a48726a4210f40f379",
+  "model_name": "logreg_v1",
+  "model_sha256": "02b23ab7a508ce89e9fdf8fae30b1b24c802cafe074ec049d1cfb54597af9ffb",
+  "note": "Promoted after Stage-5 API gate. Stage-3 metadata remains a historical snapshot.",
+  "quality_threshold": 0.8,
+  "registry_alias": "production",
+  "registry_name": "iris-classifier",
+  "registry_version": "1",
+  "release_status": "production",
+  "release_type": "model-registry-alias-and-pinned-container-snapshot",
+  "stage4_fingerprint": "c29a5801884cc2d855b51812eb44ee105b95c2628c91f7a656896b2b58009133",
+  "valid_api_cases": 18
+}

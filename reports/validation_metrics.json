@@ -1,0 +1,75 @@
+{
+  "stage": 2,
+  "seed": 42,
+  "sklearn_version": "1.8.0",
+  "train_size": 108,
+  "validation_size": 24,
+  "features": [
+    "sepal_length_cm",
+    "sepal_width_cm",
+    "petal_length_cm",
+    "petal_width_cm"
+  ],
+  "class_names": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "data_version": "iris-split-v1",
+  "train_sha256": "9e06ade2a12bcdf42d008b53a741edc709d8813e8ff7aa76e7895a1db66cb859",
+  "validation_sha256": "bbc304fc280ec894dd392b7a773a8fe34c85026def13b64d334dd75a3093a2ae",
+  "selection_rule": "highest validation Macro-F1; then validation accuracy",
+  "selected_model": "logreg_v1",
+  "models": {
+    "dummy_v1": {
+      "model_file": "models/dummy_v1.joblib",
+      "model_sha256": "375a9366c09eaa21fda345c1ef24b2dcf783fabdb5388d792124772a621df0a5",
+      "validation": {
+        "macro_f1": 0.16666666666666666,
+        "accuracy": 0.3333333333333333,
+        "confusion_matrix": [
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            8,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "logreg_v1": {
+      "model_file": "models/logreg_v1.joblib",
+      "model_sha256": "02b23ab7a508ce89e9fdf8fae30b1b24c802cafe074ec049d1cfb54597af9ffb",
+      "validation": {
+        "macro_f1": 0.9581699346405229,
+        "accuracy": 0.9583333333333334,
+        "confusion_matrix": [
+          [
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            1,
+            7
+          ]
+        ]
+      }
+    }
+  }
+}

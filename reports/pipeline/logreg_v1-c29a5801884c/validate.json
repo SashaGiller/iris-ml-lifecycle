@@ -1,0 +1,11 @@
+{
+  "api_validation_pending": true,
+  "candidate": "logreg_v1",
+  "fingerprint": "c29a5801884cc2d855b51812eb44ee105b95c2628c91f7a656896b2b58009133",
+  "macro_f1": 0.888888888888889,
+  "metric_gate_passed": true,
+  "min_macro_f1": 0.8,
+  "production_release_permitted": false,
+  "status": "passed",
+  "step": "validate"
+}

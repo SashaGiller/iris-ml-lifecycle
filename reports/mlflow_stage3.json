@@ -1,0 +1,26 @@
+{
+  "experiment": "iris-ml-lifecycle",
+  "tracking_uri": "sqlite:///mlflow.db",
+  "data_version": "iris-split-v1",
+  "eval_version": "iris-eval-v1",
+  "selection_from_validation": "logreg_v1",
+  "eval_metric_gate_pass": true,
+  "full_gate": "PENDING_API_INVALID_INPUT_CHECK",
+  "runs": {
+    "dummy_v1": {
+      "run_id": "908e76304c1e49c0b1a93225872f866c",
+      "input_fingerprint": "abde3d631518ee97b180305c3665e85346e90d1280cda4c8c8b3f249bf7fa26e"
+    },
+    "logreg_v1": {
+      "run_id": "a281636777e748a48726a4210f40f379",
+      "input_fingerprint": "7cb8fa5ffa5b325695f270f0ccfafab0f4b29bc5f4c3ee30da3d4165f64277d5"
+    }
+  },
+  "registry": {
+    "name": "iris-classifier",
+    "version": "1",
+    "run_id": "a281636777e748a48726a4210f40f379",
+    "approval_status": "pending_api_check",
+    "production_alias_assigned": false
+  }
+}

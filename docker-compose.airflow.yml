@@ -1,0 +1,20 @@
+# Local Airflow setup for reproducing the pipeline runs.
+services:
+  airflow:
+    build:
+      context: .
+      dockerfile: Dockerfile.airflow
+    command: standalone
+    environment:
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - airflow_stage4_data:/opt/airflow
+      - ./dags:/opt/airflow/dags:ro
+      - ./:/opt/airflow/iris_project
+
+volumes:
+  airflow_stage4_data:

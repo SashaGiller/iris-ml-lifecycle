@@ -1,0 +1,13 @@
+{
+  "api_validation_pending": true,
+  "candidate": "logreg_v1",
+  "fingerprint": "c29a5801884cc2d855b51812eb44ee105b95c2628c91f7a656896b2b58009133",
+  "metric_gate_passed": true,
+  "mlflow_run_id": "a281636777e748a48726a4210f40f379",
+  "note": "Candidate handoff only; HTTP 422/production alias are deferred to Stage 5.",
+  "production_released": false,
+  "registry_name": "iris-classifier",
+  "registry_version": "1",
+  "status": "candidate_ready_for_api_checks",
+  "step": "publish"
+}

@@ -1,0 +1,22 @@
+{
+  "stage": 6,
+  "scenario": "stress",
+  "sample_type": "synthetic_traffic_mix_oversampling_two_real_model_errors",
+  "representative_production_metrics": false,
+  "release_status": "production",
+  "model_version": "1",
+  "requests": 14,
+  "valid_predictions": 12,
+  "invalid_http_422": 2,
+  "unhandled_http_errors": 0,
+  "http_status_counts": {
+    "200": 12,
+    "422": 2
+  },
+  "macro_f1": 0.3333333333333333,
+  "quality_threshold": 0.8,
+  "quality_alert": true,
+  "p50_latency_ms": 2.357,
+  "p95_latency_ms": 3.201,
+  "monitoring_policy": "Investigate below threshold; do not auto-rollback on simulated sample skew"
+}

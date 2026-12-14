@@ -1,0 +1,53 @@
+{
+  "eval_version": "iris-eval-v1",
+  "eval_sha256": "b28a15b3533f8cb7afea19cb82ec610c449c1ef691c6a6f72756d03947922458",
+  "gate_version": "quality-gate-v1",
+  "selected_before_eval": "logreg_v1",
+  "selected_metric_pass": true,
+  "overall_quality_gate": "PENDING_API_INVALID_INPUT_CHECK",
+  "reason": "HTTP 422 tests on IRIS-019 and IRIS-020 are deferred to the FastAPI stage.",
+  "metrics": {
+    "dummy_v1": {
+      "macro_f1": 0.16666666666666666,
+      "accuracy": 0.3333333333333333,
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0
+        ]
+      ]
+    },
+    "logreg_v1": {
+      "macro_f1": 0.888888888888889,
+      "accuracy": 0.8888888888888888,
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          1,
+          5
+        ]
+      ]
+    }
+  }
+}

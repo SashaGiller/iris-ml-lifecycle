@@ -1,0 +1,10 @@
+{
+  "version": "quality-gate-v1",
+  "target": "valid-eval-cases-only",
+  "metric": "macro_f1",
+  "min_score": 0.8,
+  "min_valid_cases": 18,
+  "invalid_input_expected_status": 422,
+  "invalid_input_cases": 2,
+  "note": "An initial preset course threshold; fixed before final evaluation. Stage 1 does not evaluate a model."
+}

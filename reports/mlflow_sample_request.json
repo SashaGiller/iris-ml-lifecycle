@@ -1,0 +1,12 @@
+{
+  "request_id": "stage3-local-inference-001",
+  "kind": "local_inference_smoke_test_not_http",
+  "mlflow_run_id": "a281636777e748a48726a4210f40f379",
+  "registered_model": "iris-classifier",
+  "registry_version": "1",
+  "feature_count": 4,
+  "prediction": "setosa",
+  "status": "ok",
+  "latency_ms": 2.385,
+  "note": "An illustrative local model call; actual API requests and logs are stage 5."
+}

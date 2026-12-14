@@ -1,0 +1,16 @@
+{
+  "stage": 6,
+  "scenario": "local_docker_bad_configuration_and_recovery",
+  "not_a_model_retraining": true,
+  "not_a_real_incident": true,
+  "image_tag": "iris-ml-lifecycle:stage6-stable",
+  "model_version": "1",
+  "stable_before": true,
+  "failed_deployment_detected": true,
+  "fault": "IRIS_CANDIDATE=dummy_v1 rejected at startup; quality-gate bypass prevented",
+  "fault_log_excerpt": "INFO:     Started server process [1]\nINFO:     Waiting for application startup.\nERROR:    Traceback (most recent call last):\n  File \"/usr/local/lib/python3.11/site-packages/starlette/routing.py\", line 694, in lifespan\n    async with self.lifespan_context(app) as maybe_state:\n  File \"/usr/local/lib/python3.11/contextlib.py\", line 210, in __aenter__\n    return await anext(self.gen)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/app/app/main.py\", line 33, in lifespan\n    app.state.candidate = load_active_model()\n                          ^^^^^^^^^^^^^^^^^^^\n  File \"/app/app/model.py\", line 76, in load_active_model\n    candidate = load_candidate()\n                ^^^^^^^^^^^^^^^^\n  File \"/app/app/model.py\", line 30, in load_candidate\n    raise RuntimeError(\"Only the approved Stage-2 selection logreg_v1 may be served\")\nRuntimeError: Only the approved Stage-2 selection logreg_v1 may be served\n\nERROR:    Application startup failed. Exiting.\n",
+  "rollback_action": "recreate previous image with IRIS_CANDIDATE=logreg_v1",
+  "stable_after": true,
+  "registry_version_unchanged": true,
+  "rollback_kind": "docker_deployment_configuration_rollback_not_mlflow_model_rollback"
+}
